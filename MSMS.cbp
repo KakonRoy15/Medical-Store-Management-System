@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="MSMS" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/MSMS" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-Wall" />
+					<Add option="-std=gnu99" />
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/MSMS" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add option="-Wall" />
+					<Add option="-std=gnu99" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="admin.c"><Option compilerVar="CC" /></Unit>
+		<Unit filename="admin.h" />
+		<Unit filename="common.h" />
+		<Unit filename="main.c"><Option compilerVar="CC" /></Unit>
+		<Unit filename="manager.c"><Option compilerVar="CC" /></Unit>
+		<Unit filename="manager.h" />
+		<Unit filename="medicine.c"><Option compilerVar="CC" /></Unit>
+		<Unit filename="medicine.h" />
+		<Unit filename="staff.c"><Option compilerVar="CC" /></Unit>
+		<Unit filename="staff.h" />
+		<Unit filename="user.c"><Option compilerVar="CC" /></Unit>
+		<Unit filename="user.h" />
+		<Unit filename="utils.c"><Option compilerVar="CC" /></Unit>
+		<Unit filename="utils.h" />
+	</Project>
+</CodeBlocks_project_file>
